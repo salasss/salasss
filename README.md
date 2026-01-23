@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=2E8B57&center=true&vCenter=true&width=600&lines=Salut,+c'est+Salasss+👋;Master+1+HPC+%26+IA+@+UPVD;Front-End+Dev+%26+Cloud+Enthusiast;Recherche+Stage+HPC%2FIA+Mai+2026" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=2E8B57&center=true&vCenter=true&width=600&lines=Hi,+I'm+Salasss+👋;Master+1+HPC+%26+AI+@+UPVD;Front-End+Dev+%26+Cloud+Enthusiast;Seeking+HPC%2FAI+Internship+May+2026" alt="Typing SVG" />
 </h1>
 
 ---
